@@ -1,6 +1,5 @@
 # Git-Best-Practices
 Practising atomic commits, descriptive messaging, gitignore, GitHub Issues, branch protection and releases.
-# Git-Best-Practices
 
 This project demonstrates Git and GitHub best practices for collaborative software development.
 
