@@ -1,0 +1,23 @@
+# Sensitive configuration
+.env
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Python virtual environment
+.venv/
+venv/
+
+# JavaScript dependencies
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
