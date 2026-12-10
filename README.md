@@ -28,3 +28,137 @@ python3 app.py
 ## Expected output
 
 Welcome to the Git Best Practices project!
+
+
+## Assessment evidence: Git workflow and basic commands
+
+This section explains the practical workflow and links to verifiable evidence. The project was developed using a short-lived feature branch, reviewed via a pull request, merged into protected `main`, tagged, and released. The original feature branch was deleted after the merge; **its commits and review history remain available** in the merged pull request.
+
+### 1. Initial repository setup and Git basics
+
+The repository contains:
+
+- `app.py`: a small Python welcome application.
+- `README.md`: project instructions and workflow documentation.
+- `.gitignore`: patterns to avoid tracking generated and potentially sensitive files.
+
+Useful commands and their purposes:
+
+| Command | Purpose |
+| --- | --- |
+| `git init` | Initialise a local Git repository (where one does not yet exist). |
+| `git status` | Inspect changed/staged files and the current branch. |
+| `git add <file>` | Stage a specific change. |
+| `git commit -m "message"` | Record a focused change in history. |
+| `git log --oneline --graph --all --decorate` | Inspect commit and merge history. |
+| `git ls-files` | Show files tracked by Git. |
+| `git remote -v` | Check remote URLs. |
+| `git branch -a` | List local and remote-tracking branches. |
+
+The history contains the initial commit, atomic application/documentation/`.gitignore` commits, a review-fix commit, and a merge commit. [Inspect all commits on `main`](https://github.com/NANA-2016/Git-Best-Practices/commits/main/).
+
+### 2. Branching strategy and feature work
+
+**Strategy:** Keep `main` stable and protected. Create a dedicated feature branch for proposed changes, make small commits, push the branch, request review, and merge only after approval.
+
+The actual development branch was **`feature/project-setup`**, proposed for merging into **`main`** in [Pull Request #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2). Example commands from this workflow:
+
+```bash
+git switch main
+git pull origin main
+git switch -c feature/project-setup
+git add app.py
+git commit -m "feat: add welcome application"
+git push -u origin feature/project-setup
+```
+
+Further feature-branch commits documented the project objectives and added `.gitignore`. After review feedback, the final correction was committed as `7a27481` (`docs: remove duplicate README heading`). A merge commit, `f32ad14`, then incorporated the feature branch into `main`. The merged PR retains the full four-commit feature history, even though the branch was subsequently deleted.
+
+**Verifiable branch-to-main evidence:** [PR #2, merged](https://github.com/NANA-2016/Git-Best-Practices/pull/2) and [merge commit `f32ad14`](https://github.com/NANA-2016/Git-Best-Practices/commit/f32ad140007f16f8cc55b8d84bc716c280124212).
+
+### 3. Remote repository sync and pushing to GitHub
+
+The `origin` remote connects this local project to [NANA-2016/Git-Best-Practices](https://github.com/NANA-2016/Git-Best-Practices). Development changes were pushed from the feature branch so GitHub could create a pull request. After the approved merge, local `main` was synchronised with the updated remote branch.
+
+```bash
+git remote -v
+git push -u origin feature/project-setup
+# After the PR is reviewed and merged on GitHub:
+git switch main
+git pull origin main
+git status
+git log --oneline --graph --all --decorate
+```
+
+**What each command demonstrates:** `git remote -v` verifies remote configuration; `git push` publishes commits to GitHub; `git pull` retrieves and integrates remote changes; `git status` confirms the local branch and working-tree state.
+
+During final verification, local `main` was up to date with `origin/main`, the working tree was clean, and the merge commit `f32ad14` was visible on both. [GitHub commit history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/) provides independent remote evidence.
+
+### 4. Pull request and collaboration workflow
+
+[**Pull Request #2 — feat: establish initial project structure and Git best practices**](https://github.com/NANA-2016/Git-Best-Practices/pull/2)
+
+1. `NANA-2016` opened a pull request from `feature/project-setup` into `main` describing the changes and tests.
+2. Collaborator `NEIL-2019` reviewed the changes and **requested changes** because `README.md` repeated its project title.
+3. The author removed the duplicate heading and pushed commit `7a27481` to the same feature branch, updating the existing PR.
+4. `NEIL-2019` **approved** the updated PR.
+5. The PR was merged via merge commit `f32ad14`; [Issue #1](https://github.com/NANA-2016/Git-Best-Practices/issues/1) was automatically closed by `Closes #1` in the PR body.
+6. The local and remote feature branches were deleted after merge. This is normal cleanup; the merge history remains.
+
+[View the actual changed files](https://github.com/NANA-2016/Git-Best-Practices/pull/2/files) and [review discussion](https://github.com/NANA-2016/Git-Best-Practices/pull/2).
+
+### 5. Merge conflicts: actual outcome and resolution procedure
+
+**What happened:** Pull Request #2 showed **no merge conflicts**; GitHub could merge it automatically after review. The duplicate README heading was a **code-review/documentation correction, not a Git merge conflict**. No manual conflict resolution was required for this PR.
+
+If competing changes create a merge conflict in a later feature branch, the procedure is:
+
+```bash
+git switch feature/my-change
+git fetch origin
+git merge origin/main
+git status
+# Edit the conflicting files, remove <<<<<<< / ======= / >>>>>>> markers,
+# and preserve the intended combined content.
+git add <resolved-file>
+git commit
+# Run the app/tests, then publish the resolution to the PR branch.
+git push origin feature/my-change
+```
+
+Git lists conflicted files in `git status`. The developer must inspect the overlapping changes, edit and test the final version, stage the resolved files, finish the merge, and push the changes for renewed review. This is the documented procedure, **not a claim that conflicts occurred in PR #2**.
+
+### 6. Branch protection and verification
+
+An active ruleset targets `main`: changes require a pull request and at least one approval; force pushes and branch deletion are restricted. Additional review settings dismiss stale approvals, require approval of the most recent reviewable push, and require conversation resolution.
+
+A controlled test created a temporary empty commit on local `main` and attempted `git push origin main`. GitHub returned **GH013: Changes must be made through a pull request**. The rejected test commit was removed locally; `main` remained synchronised and clean. This demonstrates that direct pushes were blocked by the configured rules.
+
+### 7. GitHub Issues, tags and Releases
+
+- [**Issue #1 — Set up initial project structure and Git best practices**](https://github.com/NANA-2016/Git-Best-Practices/issues/1): completed checklist; closed when PR #2 was merged.
+- [**Merged Pull Request #2**](https://github.com/NANA-2016/Git-Best-Practices/pull/2): feature-to-main merge and independent reviewer feedback/approval.
+- [**Release v1.0.0 — Initial Stable Release**](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0): annotated version tag pointing to `f32ad14`, release notes and downloadable source archives.
+- [**Commit history**](https://github.com/NANA-2016/Git-Best-Practices/commits/main/): original feature commits and the merge commit.
+
+The `v1.0.0` release is a historical snapshot of the initial completed project. Subsequent documentation improvements are not part of that immutable tagged snapshot.
+
+### 8. Final verification commands
+
+```bash
+git status
+git branch -a
+git remote -v
+git log --oneline --graph --all --decorate
+git tag -n
+git ls-files
+python3 app.py
+```
+
+At the completion of the initial release exercise, `main` and `origin/main` pointed to `f32ad14`, `git status` reported a clean working tree, the tag was `v1.0.0`, tracked files were `.gitignore`, `README.md`, and `app.py`, and the application printed:
+
+```text
+Welcome to the Git Best Practices project!
+```
+
+**Assessment evidence summary:** [public repository](https://github.com/NANA-2016/Git-Best-Practices) · [commit history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/) · [merged PR](https://github.com/NANA-2016/Git-Best-Practices/pull/2) · [closed issue](https://github.com/NANA-2016/Git-Best-Practices/issues/1) · [published release](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0).
