@@ -3,6 +3,27 @@ Practising atomic commits, descriptive messaging, gitignore, GitHub Issues, bran
 
 This project demonstrates Git and GitHub best practices for collaborative software development.
 
+## SUBMISSION — Start here (four required items)
+
+**Public project repository:** [NANA-2016/Git-Best-Practices](https://github.com/NANA-2016/Git-Best-Practices)  
+**Complete `main` commit history:** [View all commits](https://github.com/NANA-2016/Git-Best-Practices/commits/main/)  
+**Presentation with screenshots:** [Open the PDF](presentation/Git_Best_Practices_Presentation.pdf) · [PowerPoint](presentation/Git_Best_Practices_Presentation.pptx) · [Presenter notes](presentation/PRESENTER_NOTES.md)
+
+The evidence below concerns the **original public Git-Best-Practices repository**, not a separate presentation-only repository. GitHub-specific proof is directly linked, and the original screenshots are displayed inline further down this README.
+
+| Required submission item | What to open and what it proves |
+| --- | --- |
+| **1. Public repository, project files and full commit history** | [Repository home](https://github.com/NANA-2016/Git-Best-Practices) has `app.py`, `.gitignore` and `README.md`. [Initial commit `d7b65ea`](https://github.com/NANA-2016/Git-Best-Practices/commit/d7b65ea07a80a8379b856fb0833a822cd41546aa), [complete main history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/), and [merge commit `f32ad14`](https://github.com/NANA-2016/Git-Best-Practices/commit/f32ad140007f16f8cc55b8d84bc716c280124212). See **Section 1** and the embedded screenshots below. |
+| **2. At least one feature-branch-to-main merged Pull Request** | [**Merged Pull Request #2**](https://github.com/NANA-2016/Git-Best-Practices/pull/2): `feature/project-setup` → `main`, code reviewed by `NEIL-2019`, corrected after feedback and approved. [Files changed](https://github.com/NANA-2016/Git-Best-Practices/pull/2/files); [merge commit](https://github.com/NANA-2016/Git-Best-Practices/commit/f32ad140007f16f8cc55b8d84bc716c280124212). **Section 4** has the full sequence and screenshots. |
+| **3. README branching strategy and merge-conflict handling** | **Section 2** describes the strategy: stable protected `main`, short-lived feature branch, atomic commits, push to `origin`, PR review, approval, merge and cleanup. **Section 5** explains conflict identification and resolution using `git status`, editing conflict markers, `git add`, `git commit`, testing and pushing. **No actual merge conflict happened in PR #2**; the duplicate README heading was a review correction. |
+| **4. Screenshots or links to GitHub Issues and Releases** | [**Completed Issue #1**](https://github.com/NANA-2016/Git-Best-Practices/issues/1) and [**published Release v1.0.0**](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0). These are browser-viewable GitHub records, with supporting screenshots in **Section 7** and in the PDF. |
+
+**Remote push and pull:** The actual work was committed on `feature/project-setup` and pushed to GitHub to open PR #2. Local `main` was updated after merging with `git pull origin main`. **Section 3** provides the commands, explanations and screenshot.
+
+**How to present it:** Open this README, follow the numbered Sections 1–7 and their embedded screenshots, then open the PDF for the 16-slide visual walkthrough. The `v1.0.0` release captures the original milestone; it intentionally predates later assessment documentation.
+
+---
+
 ## START HERE — Git Workflow Assessment Evidence
 
 > **For the assessor:** You can review the whole practical project directly on GitHub. The links below open browser-readable GitHub pages; you do **not** need to download the ZIP, PowerPoint, or PDF to verify the original development workflow.
