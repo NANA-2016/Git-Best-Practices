@@ -3,6 +3,28 @@ Practising atomic commits, descriptive messaging, gitignore, GitHub Issues, bran
 
 This project demonstrates Git and GitHub best practices for collaborative software development.
 
+## START HERE — Git Workflow Assessment Evidence
+
+> **For the assessor:** You can review the whole practical project directly on GitHub. The links below open browser-readable GitHub pages; you do **not** need to download the ZIP, PowerPoint, or PDF to verify the original development workflow.
+
+| Assessment criterion | Direct, verifiable evidence |
+| --- | --- |
+| Repository setup and initial commit | [Repository files](https://github.com/NANA-2016/Git-Best-Practices) and [complete commit history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/) (initial commit `d7b65ea`) |
+| Feature branch and atomic development | [Pull Request #2 — `feature/project-setup` → `main`](https://github.com/NANA-2016/Git-Best-Practices/pull/2) and [changed files](https://github.com/NANA-2016/Git-Best-Practices/pull/2/files) |
+| Remote sync and GitHub push | See **Section 3** below for `git remote -v`, `git push`, `git pull`, and explanations. The [published commits on GitHub](https://github.com/NANA-2016/Git-Best-Practices/commits/main/) and PR #2 confirm changes reached the remote. |
+| Pull request, collaboration, review and merge | [Original merged PR #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2), reviewer feedback and approval; [documentation PR #3](https://github.com/NANA-2016/Git-Best-Practices/pull/3) |
+| Project tracking | [Completed GitHub Issue #1](https://github.com/NANA-2016/Git-Best-Practices/issues/1) |
+| Version control release | [Published release v1.0.0](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0) |
+| Presentation & additional screenshots | [Presentation folder](presentation/) — view the PDF and assessment index from the repository after this PR has been merged. |
+
+**Workflow summary:** `main` was protected. Changes were developed in `feature/project-setup`, committed in logical units, pushed to `origin`, reviewed by collaborator `NEIL-2019`, corrected after feedback, approved and merged in PR #2. The feature branch was then deleted, which does **not** remove its commit history or merged PR. The local `main` branch was synchronised afterwards using `git pull origin main`. A subsequent branch `docs/assessment-evidence` followed the same review process in PR #3.
+
+**Merge conflict clarification:** There was no Git merge conflict in PR #2; the duplicate README heading was a review correction. Section 5 below describes the procedure for resolving a conflict should one occur.
+
+**Application test:** Run `python3 app.py`; expected output: `Welcome to the Git Best Practices project!`.
+
+---
+
 ## Project objectives
 
 - Create atomic commits.
