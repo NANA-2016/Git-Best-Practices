@@ -47,6 +47,8 @@ Run the following command:
 python3 app.py
 ```
 
+<img width="452" height="62" alt="image" src="https://github.com/user-attachments/assets/1d7748ba-38d9-4c81-8a18-7e63bb2cacd0" />
+
 ## Expected output
 
 Welcome to the Git Best Practices project!
