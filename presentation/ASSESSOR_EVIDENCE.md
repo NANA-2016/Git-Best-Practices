@@ -1,31 +1,53 @@
-# Assessment evidence index
+# Assessment submission — verified evidence index
 
-**Repository:** NANA-2016/Git-Best-Practices  
-**Branch:** `main`  
-**Presentation:** 16 slides; original screenshots in `screenshots/`.
+**Public GitHub repository:** [NANA-2016/Git-Best-Practices](https://github.com/NANA-2016/Git-Best-Practices)  
+**Full commit history:** [Browse all commits on `main`](https://github.com/NANA-2016/Git-Best-Practices/commits/main/)  
+**Feature-branch PR (merged):** [Pull Request #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2)  
+**Presentation:** [PDF with original screenshots](Git_Best_Practices_Presentation.pdf) · [Editable PowerPoint](Git_Best_Practices_Presentation.pptx) · [Presenter notes](PRESENTER_NOTES.md)
 
-| Assessment area | Verified GitHub evidence | Supporting screenshot |
-| --- | --- | --- |
-| Setup and initial commit | [Commit history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/) | `screenshots/01-public-repository.webp` and `09-public-commits.webp` |
-| Branching and feature work | [Merged PR #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2) from `feature/project-setup` to `main` | `screenshots/08-branch-graph.webp` |
-| Remote synchronisation | [Root README documentation](https://github.com/NANA-2016/Git-Best-Practices/blob/main/README.md) plus merge history | `screenshots/07-remote-sync.webp` |
-| Pull requests and collaboration | [PR #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2) and [PR #3](https://github.com/NANA-2016/Git-Best-Practices/pull/3) | `screenshots/03-pull-requests-merged.webp`, `04-pr3-review-approved.webp` |
-| Documentation | [Updated root README](https://github.com/NANA-2016/Git-Best-Practices/blob/main/README.md) | `screenshots/02-readme-workflow.webp` |
-| GitHub Issue | [Closed Issue #1](https://github.com/NANA-2016/Git-Best-Practices/issues/1) | `screenshots/05-issue-closed.webp` |
-| GitHub Release | [v1.0.0](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0) | `screenshots/06-release-v1.webp` |
-| Branch protection | [Root README's ruleset explanation](https://github.com/NANA-2016/Git-Best-Practices/blob/main/README.md) | `screenshots/10-branch-protection.webp` |
+This file is intended to be readable **directly in GitHub**, with no separate screenshot-folder download needed.
 
-## Key commits
-- `d7b65ea` — initial commit
-- `2cbf347` — welcome app feature
-- `b2800c6` — project documentation
-- `a734493` — gitignore
-- `7a27481` — correction following review
-- `f32ad14` — merge PR #2; tagged `v1.0.0`
-- `684211d` — assessment documentation
-- `ff33f29` — merge PR #3
+## 1. Repository setup and full history
 
-## Accuracy
-PR #2 did not have an actual Git merge conflict; the duplicate heading was a code-review correction. The documented conflict-resolution procedure describes how future conflicts would be handled. The cause of the external 25/100 automated score is unknown, and no different score is claimed.
+- [Repository files](https://github.com/NANA-2016/Git-Best-Practices): `README.md`, `app.py` and `.gitignore`.
+- [Initial commit `d7b65ea`](https://github.com/NANA-2016/Git-Best-Practices/commit/d7b65ea07a80a8379b856fb0833a822cd41546aa).
+- [Full `main` commit history](https://github.com/NANA-2016/Git-Best-Practices/commits/main/).
 
-**The screenshot files named here must be uploaded before the evidence package is complete.**
+![Public repository and initial setup](https://github.com/user-attachments/assets/22210ae1-42ef-4681-b40d-12d85353e45b)
+
+## 2. Feature branch → merged pull request
+
+- Branch: `feature/project-setup`.
+- Target: protected `main`.
+- [Merged PR #2](https://github.com/NANA-2016/Git-Best-Practices/pull/2), [changed files](https://github.com/NANA-2016/Git-Best-Practices/pull/2/files), [merge commit `f32ad14`](https://github.com/NANA-2016/Git-Best-Practices/commit/f32ad140007f16f8cc55b8d84bc716c280124212).
+- After merge, the feature branch was deleted; history remains in PR #2 and the commit log.
+
+![Feature branch creation](https://github.com/user-attachments/assets/ced4345e-424e-4377-aede-89f2281cb265)
+
+![Pull request and GitHub collaboration](https://github.com/user-attachments/assets/21a0ceca-4421-4018-af21-e741b1d017c1)
+
+## 3. Remote synchronisation and pushing to GitHub
+
+Commands used/explained in the [main README](https://github.com/NANA-2016/Git-Best-Practices/blob/main/README.md): `git remote -v`, `git push -u origin feature/project-setup`, `git switch main`, `git pull origin main`, `git status`. GitHub's published commits and PRs independently demonstrate the remote feature work.
+
+![Terminal Git add commit pull and push](https://github.com/user-attachments/assets/98c69e20-da41-42f9-9c97-12a20ce0826d)
+
+## 4. Review, merge and conflict-handling documentation
+
+Reviewer `NEIL-2019` requested removal of a duplicate README heading. The correction was committed as `7a27481`, approved, and merged in PR #2. This was a **review correction**, **not a merge conflict**.
+
+If a conflict occurs, run `git fetch origin` and `git merge origin/main` on the feature branch, inspect `git status`, edit conflicting files to remove conflict markers, stage with `git add`, finish the merge, test and push. The full procedure is documented in **Section 5 of the root README**.
+
+![PR review and changes](https://github.com/user-attachments/assets/792c844c-68bb-4666-b786-101a6a06dab6)
+
+## 5. GitHub-specific Issues and Releases
+
+- [Completed GitHub Issue #1](https://github.com/NANA-2016/Git-Best-Practices/issues/1) — tracked setup tasks; closed after PR #2.
+- [GitHub Release v1.0.0](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0) — release tag for original stable project milestone.
+- [Merged documentation PR #3](https://github.com/NANA-2016/Git-Best-Practices/pull/3) — further collaborator-approved documentation improvements.
+
+![GitHub Issues and Releases](https://github.com/user-attachments/assets/ccc2fdf6-8ddd-4b77-bf0d-3d37e339b4e8)
+
+## Accuracy and submission status
+
+These links and embedded images document the **original** Git-Best-Practices repository. PR #2 had **no actual merge conflict**. The PDF and PowerPoint are stored in `presentation/` on the current presentation branch; this submission material becomes available on `main` when PR #4 passes review and is merged.
