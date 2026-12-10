@@ -30,7 +30,7 @@ This file is intended to be readable **directly in GitHub**, with no separate sc
 
 Commands used/explained in the [main README](https://github.com/NANA-2016/Git-Best-Practices/blob/main/README.md): `git remote -v`, `git push -u origin feature/project-setup`, `git switch main`, `git pull origin main`, `git status`. GitHub's published commits and PRs independently demonstrate the remote feature work.
 
-![Terminal Git add commit pull and push](https://github.com/user-attachments/assets/98c69e20-da41-42f9-9c97-12a20ce0826d)
+![Terminal Git add commit pull and push](https://github.com/user-attachments/assets/21a0ceca-4421-4018-af21-e741b1d017c1)
 
 ## 4. Review, merge and conflict-handling documentation
 
@@ -38,7 +38,7 @@ Reviewer `NEIL-2019` requested removal of a duplicate README heading. The correc
 
 If a conflict occurs, run `git fetch origin` and `git merge origin/main` on the feature branch, inspect `git status`, edit conflicting files to remove conflict markers, stage with `git add`, finish the merge, test and push. The full procedure is documented in **Section 5 of the root README**.
 
-![PR review and changes](https://github.com/user-attachments/assets/792c844c-68bb-4666-b786-101a6a06dab6)
+![PR review and changes](https://github.com/user-attachments/assets/1cf3c584-7983-471f-ae8b-b64fcd11eed0)
 
 ## 5. GitHub-specific Issues and Releases
 
@@ -46,7 +46,7 @@ If a conflict occurs, run `git fetch origin` and `git merge origin/main` on the 
 - [GitHub Release v1.0.0](https://github.com/NANA-2016/Git-Best-Practices/releases/tag/v1.0.0) — release tag for original stable project milestone.
 - [Merged documentation PR #3](https://github.com/NANA-2016/Git-Best-Practices/pull/3) — further collaborator-approved documentation improvements.
 
-![GitHub Issues and Releases](https://github.com/user-attachments/assets/ccc2fdf6-8ddd-4b77-bf0d-3d37e339b4e8)
+![GitHub Issues and Releases](https://github.com/user-attachments/assets/58777bac-efb0-4552-800d-54ee430d9336)
 
 ## Accuracy and submission status
 
