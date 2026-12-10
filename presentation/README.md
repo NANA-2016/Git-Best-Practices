@@ -6,13 +6,13 @@ This folder contains the presentation materials for the public [Git-Best-Practic
 
 ## Files
 
-- `Git_Best_Practices_Presentation.pptx` — editable presentation with screenshots embedded.
-- `Git_Best_Practices_Presentation.pdf` — PDF presentation with screenshots embedded.
+- [**Git_Best_Practices_Presentation.pdf**](Git_Best_Practices_Presentation.pdf) — browser-viewable PDF with ten screenshots embedded.
+- [**Git_Best_Practices_Presentation.pptx**](Git_Best_Practices_Presentation.pptx) — editable PowerPoint with screenshots embedded.
 - `screenshots/` — the ten original screenshots documenting the workflow.
-- `ASSESSOR_EVIDENCE.md` — matching assessment criteria to actual GitHub records and screenshots.
-- `PRESENTER_NOTES.md` — slide-by-slide speaking guide.
+- [**ASSESSOR_EVIDENCE.md**](ASSESSOR_EVIDENCE.md) — direct GitHub proof by assessment criterion.
+- [**PRESENTER_NOTES.md**](PRESENTER_NOTES.md) — slide-by-slide speaking guide.
 
-**Upload status:** The text index and presenter notes are being prepared on this branch. The PowerPoint, PDF, and screenshots must also be uploaded to this folder before merging this branch into `main`; do not submit this package until those files appear on GitHub.
+**Availability:** The PowerPoint and PDF have been uploaded to this branch and can be opened from the files below. The individual images in `screenshots/` have not yet been uploaded; however, ten screenshots are already embedded in the PDF and PowerPoint. Do not treat the individual screenshot links in `ASSESSOR_EVIDENCE.md` as accessible until they have been uploaded. This presentation branch is subject to review via PR #4 before it becomes visible under `main`.
 
 ## Verified repository history
 
