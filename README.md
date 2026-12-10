@@ -81,6 +81,9 @@ Useful commands and their purposes:
 
 The history contains the initial commit, atomic application/documentation/`.gitignore` commits, a review-fix commit, and a merge commit. [Inspect all commits on `main`](https://github.com/NANA-2016/Git-Best-Practices/commits/main/).
 
+<img width="797" height="512" alt="image" src="https://github.com/user-attachments/assets/22210ae1-42ef-4681-b40d-12d85353e45b" />
+
+
 ### 2. Branching strategy and feature work
 
 **Strategy:** Keep `main` stable and protected. Create a dedicated feature branch for proposed changes, make small commits, push the branch, request review, and merge only after approval.
